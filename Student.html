@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Login App</title>
+
+    <style>
+        body{
+            margin:0;
+            padding:0;
+            font-family: Arial;
+            background: linear-gradient(to right, #4facfe, #00f2fe);
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .container{
+            width:300px;
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0px 0px 15px gray;
+            text-align:center;
+        }
+
+        h2{
+            margin-bottom:20px;
+            color:#333;
+        }
+
+        input{
+            width:100%;
+            padding:10px;
+            margin:10px 0;
+            border-radius:8px;
+            border:1px solid gray;
+            font-size:16px;
+        }
+
+        button{
+            width:100%;
+            padding:10px;
+            background:#4facfe;
+            color:white;
+            border:none;
+            border-radius:8px;
+            font-size:16px;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:#008cdd;
+        }
+
+        #message{
+            margin-top:15px;
+            color:green;
+            font-weight:bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Student Login</h2>
+
+    <input type="text" id="username" placeholder="Enter Username">
+
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <button onclick="login()">Login</button>
+
+    <p id="message"></p>
+</div>
+
+<script>
+
+function login()
+{
+    let user = document.getElementById("username").value;
+    let pass = document.getElementById("password").value;
+
+    if(user == "admin" && pass == "1234")
+    {
+        window.location.href = "home.html";
+    }
+    else
+    {
+        document.getElementById("message").innerHTML =
+        "Invalid Username or Password";
+    }
+}
+
+</script>
+
+</body>
+</html>
